@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>WinExe</OutputType>
+  <TargetFramework>net8.0-windows</TargetFramework>
+  <UseWindowsForms>true</UseWindowsForms>
+  <Nullable>enable</Nullable>
+  <ImplicitUsings>enable</ImplicitUsings>
+  <AssemblyName>落袋</AssemblyName>
+  <RootNamespace>Luodai</RootNamespace>
+  <ApplicationIcon>app.ico</ApplicationIcon>
+  <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  <SelfContained>false</SelfContained>
+  <PublishSingleFile>true</PublishSingleFile>
+  <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  <EnableSingleFileAnalyzer>false</EnableSingleFileAnalyzer>
+  <DebugType>none</DebugType>
+  <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  <Version>2.1.2</Version>
+  <Authors>Ratel-pwn</Authors>
+  <Copyright>Copyright (c) 2026 Ratel-pwn</Copyright>
+  <RepositoryUrl>https://github.com/Ratel-pwn/Luodai</RepositoryUrl>
+  <PackageLicenseExpression>AGPL-3.0-only</PackageLicenseExpression>
+ </PropertyGroup>
+ <ItemGroup>
+  <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2903.40" />
+  <EmbeddedResource Include="../../LICENSE" LogicalName="license.txt" />
+  <EmbeddedResource Include="ui/*" LogicalName="%(Filename)%(Extension)"/>
+ </ItemGroup>
+ <Target Name="IgnoreUnusedWpf" BeforeTargets="ResolveAssemblyReferences"><ItemGroup><Reference Remove="@(Reference)" Condition="'%(Filename)' == 'Microsoft.Web.WebView2.Wpf'" /></ItemGroup></Target>
+</Project>

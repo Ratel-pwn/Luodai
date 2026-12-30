@@ -1,0 +1,165 @@
+
+#projects{display:none;--line:#e9eae7;--sage:#246856}
+.projectPage #layout{grid-template-columns:var(--nav) minmax(0,1fr)}
+.projectPage #projects{display:grid;grid-template-columns:clamp(320px,26.2vw,438px) minmax(0,1fr);min-height:0;min-width:0}
+.projectPage main,.projectPage aside,.projectPage #shade{display:none!important}
+.navdivider{border-top:1px solid #e6e8e4;margin:15px 10px}
+.navlabel{margin-top:16px}
+.pleft{border-right:1px solid var(--line);display:flex;min-height:0;flex-direction:column;background:#fff}
+#projectsBar{padding:23px 21px 2px}
+.ptitle,.plabel,.prcard,.pstr>div,.pcrumb,.prname,.pactions,.branchrow,.trees,.nextline,.taskline,#nextform,.ptabs,.gitfile,.change,.commitline,.clean,.projectfile,.pfiletitle,.todoHead,.worktree,.loading,.treehint{display:flex;align-items:center;min-width:0}
+.ptitle{gap:5px}.ptitle h1{font-size:22px}
+.plusproject{background:#262d29;color:white;margin-left:4px;border-radius:9px;width:31px;height:31px}
+.plusproject:hover{background:#424a46;color:white}
+.ptypes{margin-top:21px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;background:#f3f4f2;padding:4px;border-radius:10px}
+.ptypes button{font-size:13.5px;color:#727771;border-radius:7px;line-height:31px}
+.ptypes button.on{background:white;font-weight:600;color:#282b28;box-shadow:0 1px 4px #19231114}
+.plabel{margin:13px 0 5px;gap:6px;font-size:12px;color:#737973}
+.plabel label{position:relative;display:flex;align-items:center;gap:6px;max-width:64%}
+.plabel select,.trees select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.plabel select option,.trees select option{background:white;color:var(--ink)}
+.plabel small,.nextline small{color:#8c928d;font-size:12px}
+.plabel .star{padding:5px 6px;font-size:12.5px;gap:5px;color:#717873}
+.plabel .star svg{width:14px}
+.star.filled svg,.pstr svg.lit,.pstr b+svg{color:#d78c1a;fill:#ffc156}
+#projectsList{flex:1;overflow:auto;scrollbar-gutter:stable;padding:0 6px 28px 13px}
+.prcard{width:100%;border-radius:11px;text-align:left;gap:12px;padding:15px 12px;position:relative;justify-content:flex-start;margin-bottom:3px}
+.prcard.selected{background:#fff1ea}
+.prcard:not(.selected):hover{background:#f6f7f5}
+.pstr{min-width:0;flex:1}
+.pstr>div{gap:6px;min-height:21px}
+.pstr b{font-weight:600;font-size:14.5px;letter-spacing:.01px}
+.pstr em{color:#c96b2e}
+.pstr .pdetail{color:#777f78;font-size:12.2px;margin-top:3px;gap:7px}
+.pdetail i{background:#bcbfbb;width:3px;height:3px;border-radius:50%;flex:none}
+.pdetail span:first-child{flex-shrink:1.4}
+.pdetail span:nth-child(3){flex-shrink:1.8}
+.pstr .treenum{display:inline-flex;align-items:center;gap:3px;margin-left:auto;flex-shrink:0}
+.projecticon{height:40px;width:40px;display:grid;place-items:center;flex-shrink:0;border-radius:11px;background:#ecf2fc;color:#476da5}
+.projecticon.t1{color:#4a7d67;background:#e6f1ea}.projecticon.t2{color:#8267b0;background:#f0ecf7}
+.projecticon.t3{color:#ae7036;background:#f7efe2}.projecticon.t4{color:#347c89;background:#e2f1f4}
+.projecticon.t5{color:#ad6267;background:#f8eaec}
+.selected .projecticon{background:#fff;color:var(--orange);box-shadow:0 1px 4px #ae583321}
+.selected .pstr b{color:#ab3f1e}
+.dotcount{background:#fff0e9;color:#bb4b2b;min-width:19px;text-align:center;line-height:19px;font-weight:600;border-radius:6px}
+.selected .dotcount{background:white}
+.more{color:var(--orange);padding:10px;width:100%}
+#projectDetail,.pendingWrap{min-width:0;min-height:0;overflow:auto;scrollbar-gutter:stable}
+.pcontent{max-width:1160px;margin:0 auto;padding:26px clamp(22px,2.6vw,52px) 42px}
+.pcrumb{font-size:12.5px;color:#757c76;gap:9px;overflow-wrap:anywhere}
+.pcrumb>.icon{height:27px;width:27px;border-radius:7px;color:#80857f}
+.pcrumb>.icon svg{width:16px}
+.tech{background:#f4f5f2;color:#676e68;padding:2px 8px;border-radius:6px;font-weight:500;font-size:11.5px}
+.prname{gap:16px;margin:10px 0 17px;justify-content:space-between}
+.prname h2{font-weight:650;font-size:clamp(23px,1.85vw,32px);letter-spacing:-.75px;line-height:1.4;user-select:text}
+.pactions{gap:8px;flex-shrink:0}
+.pactions button{height:35px;font-size:13px;padding:0 13px;border-radius:9px}
+.pactions button.icon{width:35px;padding:0}
+.prhead .warning{margin-top:13px}
+.branchrow{flex-wrap:wrap;gap:7px 13px}
+.trees{position:relative;gap:8px;color:var(--sage);padding:5px 10px;border-radius:7px;background:#eaf4ef;max-width:78%;font-size:13px}
+.trees b{font-weight:600}
+.trees:has(select):hover{background:#ddeadf}
+.treehint,.remote{color:#69736b;font-size:12.5px}
+.remote{max-width:40%}
+.treehint{gap:5px;padding:5px}.treehint svg{width:15px}
+.workpath{color:#7e847f;font-size:12.5px;margin:12px 0 0;gap:9px;max-width:100%;text-align:left}
+.workpath:hover{background:none;color:var(--ink)}
+#nextbox{border:1px solid #e4e6e0;border-radius:13px;background:linear-gradient(122deg,#f6f7f3,#fafaf8);padding:13px 17px 15px;margin:23px 0 19px}
+.nextline{gap:8px;font-size:14px;margin-bottom:7px}
+.nextline>svg{color:#525d53}
+.nextline b{font-weight:650}
+.handoff{color:#526057;font-size:12.5px;font-weight:550;gap:6px;padding:6px}
+.handoff svg{width:15px}
+#nextform{gap:9px;line-height:34px;background:white;border:1px solid #e6e8e2;border-radius:8px;padding:1px 5px 1px 11px;color:#939b93}
+#nextform:focus-within{border-color:#f0a68a;box-shadow:0 0 0 2px #f75e1312}
+#nextform input{flex:1;min-width:0;font-size:13.5px;line-height:33px}
+#nextform input::placeholder{color:#949993}
+#nextform button{height:26px;width:27px;border-radius:6px;color:#858a84}
+#nextform:focus-within button{background:var(--orange);color:white}
+.ptasks{overflow-y:auto;max-height:192px}
+.taskline{gap:6px;align-items:flex-start;padding:3px 0}
+.taskline:last-child{margin-bottom:8px}
+.taskline>span{padding:4px 0;overflow-wrap:anywhere;font-size:13.5px;user-select:text;flex:1;line-height:1.65}
+.taskline>.icon{width:25px;height:30px;color:#919990}
+.taskline .taskedit{opacity:0}.taskline:hover .taskedit,.taskedit:focus{opacity:1}
+.taskline.checked>span{text-decoration:line-through;color:#848b84}
+.taskline.checked svg{color:#438874}
+.done{margin-top:10px;font-size:12px;color:#757e77}
+.done summary{padding:4px 0}
+.ptabs{gap:clamp(13px,1.6vw,25px);border-bottom:1px solid var(--stroke);margin-bottom:5px}
+.ptabs [data-act=pr-tab]{color:#747a75;border-radius:0;position:relative;font-size:13.5px;padding:11px 0 12px}
+.ptabs [data-act=pr-tab]:hover{color:var(--ink);background:none}
+.ptabs button.chosen{font-weight:650;color:var(--ink)}
+.ptabs button.chosen:after{content:'';height:2.5px;border-radius:4px;background:var(--orange);position:absolute;bottom:-1px;left:0;right:0}
+.ptabs small{color:#737972;font-size:11.5px;background:#f1f2ef;padding:1px 6px;border-radius:5px}
+.ptabs .chosen small{color:#c94a26;background:#fff0e9}
+.ptabs .text{padding-right:0}
+#projectpane{padding-top:5px}
+.changestats,.lastlog{font-size:12px;color:#7c827c;padding:5px 0 10px}
+.gitfile,.commitline,.projectfile{border-bottom:1px solid #f0f1ee;min-height:43px;gap:7px}
+.gitfile:last-child,.commitline:last-child,.projectfile:last-child{border-bottom:0}
+.change,.pfiletitle{flex:1;align-self:stretch;justify-content:flex-start;gap:12px;text-align:left;font-size:13.5px;line-height:20px;border-radius:5px;padding:7px 4px;color:#393e39}
+.change:hover,.pfiletitle:hover{background:#f7f8f6}
+.change>svg,.toCode{color:#939a94}
+.change>small{margin-left:auto;font-size:11.5px;color:#8a908a}
+.gitfile .toCode{width:29px;height:29px}.gitfile .toCode:hover{color:var(--orange)}
+.gitfile [data-act=pr-linkdoc]{color:#5e7066;font-size:12px;padding:5px}.gitfile [data-act=pr-linkdoc] svg{width:14px}
+.flag{min-width:44px;text-align:center;padding:2px 4px;font-size:11.5px;line-height:19px;color:#a96c24;background:#fcf2dd;border-radius:6px}
+.flag.D,.flag.U{color:#ad4440;background:#fcecea}.flag.A,.flag.new{color:var(--green);background:#e5f3eb}.flag.R{color:#526fa9;background:#e8edf8}
+.loading{color:#858b85;justify-content:center;padding:34px 0;font-size:13px}
+.clean{color:#38715b;gap:8px;padding:13px 8px 20px 3px;font-size:13px}
+.commitline{gap:12px;font-size:13.5px;color:#383e39}
+.commitline svg{color:#959d94}
+.commitline button{font:12px Consolas,monospace;color:#487365;background:#f2f6f4;padding:3px 6px;border-radius:5px}
+.commitline time{font-size:12px;color:#868b85;margin-left:auto;white-space:nowrap}
+.pfiletitle>div:last-child,.worktree>div,.choose button div,.todoHead>div{min-width:0;flex:1}
+.pfiletitle b{font-weight:560}
+.pfiletitle small,.worktree small,.choose small{display:block;color:#808780;font-size:12px;margin-top:3px}
+.pfiletitle .thumb{width:59px}
+.projectfile .saved{color:var(--green);background:var(--jade)}
+#projects .empty{min-height:215px}
+#projectDetail>.empty{height:100%;padding:24px;line-height:1.7}
+#projectDetail>.empty button{margin-top:8px}
+#projectDetail>.empty button svg{color:inherit}
+.projectPage.pendingPage #projects{display:block;height:100%}
+.pendingWrap{height:100%}
+.pendingArea{max-width:890px;margin:0 auto;padding:32px 36px}
+.pendingArea .ptitle{gap:12px;margin-bottom:23px}
+.todoHead{gap:13px;border-bottom:1px solid var(--stroke);padding-bottom:12px;margin-bottom:9px}
+.todoHead .cut{font-size:12px;color:var(--muted);margin-top:4px}
+.todoHead .flex{flex:0}
+.todoBlock{border:1px solid var(--stroke);border-radius:12px;padding:16px 18px 5px;margin:13px 0}
+.worktree,.choose button{width:100%;border-radius:10px;justify-content:flex-start;gap:15px;text-align:left;padding:13px;color:#3e4840;white-space:normal;overflow-wrap:anywhere}
+.worktree>div{user-select:text}.worktree.on{background:#eaf3ed;color:#226e54}
+.manualdir{display:block;margin:3px 10px 13px;color:#606960;font-weight:550;font-size:13px}
+.manualdir input{display:block;width:100%;min-width:0;margin-top:8px;padding:10px 12px;border:1px solid var(--line,#e3e7e2);border-radius:9px;font-size:13px;user-select:text}
+.manualdir input:focus{border-color:#e58a6b}
+.treeList,.choose{overflow:auto;padding:13px 16px 18px}
+.choose button svg:last-child{color:#8f948e}
+.treesdlg{width:min(730px,90vw)}
+.editvalue,#context{width:100%;border:1px solid #dadfd9;border-radius:9px;padding:10px 12px;outline:none}
+.editvalue:focus,#context:focus{border-color:#db8665}
+.pmhelp{font-size:13px;color:#6d746d;line-height:1.8;margin:13px 0}
+.ctxbody{padding:23px 23px 17px;overflow:auto}
+#context{font-size:13.5px;line-height:1.75;height:min(51vh,500px);resize:none}
+.contextdlg{width:min(750px,90vw)}
+.diffdlg{width:min(1140px,94vw)}
+.diffname{font-size:13px;color:#607267;padding:13px 26px;background:#f7f8f6;word-break:break-all;user-select:text}
+#patch{overflow:auto;padding:15px 24px 26px;user-select:text;font-size:13px}
+#patch h4{font-size:14px;margin:8px 0;color:#435046}
+#patch pre{font:13px/1.6 Consolas,"Microsoft YaHei UI",monospace;margin:0 0 20px;white-space:pre-wrap;tab-size:4;overflow-wrap:anywhere}
+#patch pre span{display:block;padding:0 5px;min-height:1.5em}
+.added{background:#e7f6e8;color:#265b30}.gone{background:#ffeded;color:#8c373d}.chunk{background:#eaf1fa;color:#3d5685}
+@media(max-width:1270px){
+.projectPage #projects{grid-template-columns:300px minmax(0,1fr)}.ptabs{gap:16px}.ptabs [data-act=pr-tab]{gap:5px}.pcontent{padding:20px 22px 32px}.pactions{gap:6px}.pactions button{padding:0 10px}.pactions button.icon{padding:0}
+}
+@media(max-width:1110px){
+.projectPage #projects{grid-template-columns:257px minmax(0,1fr)}#projectsBar{padding:18px 14px 3px}.prcard{padding:13px 9px;gap:9px}.projecticon{width:32px;height:34px}.projecticon svg{width:18px}.pstr b{font-size:13.5px}
+#projectsList{padding:0 3px 20px 9px}.ptitle h1{font-size:20px}.ptypes{margin-top:13px}.ptabs{gap:13px;flex-wrap:wrap}.pcontent{padding:17px 16px 24px}.ptabs [data-act=pr-tab]{font-size:12.5px}.ptabs small{display:none}.ptabs .text{font-size:12px}.remote{display:none}.prname{flex-wrap:wrap;gap:12px;margin:9px 0 14px}.prname h2{max-width:100%}.pcrumb{gap:6px}.ptabs .flex{display:none}.ptabs .text{margin-left:auto}
+}
+@media(max-width:960px){
+.projectPage #projects{grid-template-columns:236px minmax(0,1fr)}#nextbox{padding:10px 12px;margin-top:15px;margin-bottom:10px}
+.ptabs{gap:10px}.projectfile{gap:3px}.projectfile .mini{width:37px;height:35px}.pfiletitle{gap:8px}.pfiletitle b{font-size:12.5px}.pfiletitle small{font-size:11px}.prname{flex-direction:column;align-items:flex-start}.prname h2{font-size:21px}.trees{max-width:92%}.pactions button{height:31px}
+}
+@media(max-height:700px){.navdivider{margin:9px 10px}.navlabel{margin-top:8px}#projectsBar{padding-top:14px}.ptypes{margin-top:11px}.prcard{padding:10px}.pcontent{padding-top:13px}}

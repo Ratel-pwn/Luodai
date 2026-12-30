@@ -1,0 +1,31 @@
+# Build and developer tools
+**/bin/
+**/obj/
+artifacts/
+TestResults/
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.pdb
+*.exe
+*.dll
+*.zip
+*.nupkg
+
+# Portable installs, indexes, credentials and drafts
+local/
+*.local/
+落袋数据/
+偏好和记录.json*
+项目.json*
+*.bak
+*.tmp
+*.log
+*.WebView2/
+.env*
+*.pfx
+*.key
+*.pem
+__pycache__/
